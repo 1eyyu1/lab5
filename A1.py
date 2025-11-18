@@ -1,0 +1,5 @@
+fulltext = input("Исходный текст:")
+pos = fulltext.rfind('(')
+pos1 = fulltext.rfind(')')
+text = fulltext.replace(fulltext[pos-1:pos1+1], '')
+print("Укороченный текст: ", text)
